@@ -1,0 +1,12 @@
+torch
+torchvision
+Pillow
+fastapi
+uvicorn
+tritonclient[grpc]
+numpy
+grpcio
+locust
+aiohttp
+requests
+
